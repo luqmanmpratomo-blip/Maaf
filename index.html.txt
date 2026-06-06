@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love ❤️</title>
+    <style>
+        /* --- STYLE DASAR & TEMA BIAR MATCHING --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ffe5ec 0%, #ffc2d1 50%, #ffb3c6 100%);
+            color: #4a3f35;
+            overflow-x: hidden;
+            padding: 20px 10px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* --- BINGKAI UTAMA (GLASSMORPHISM CARD) --- */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.55);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            border-radius: 20px;
+            padding: 25px 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 32px 0 rgba(255, 105, 180, 0.15);
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: #ff4d6d;
+            text-align: center;
+            margin-bottom: 15px;
+            font-family: 'Georgia', serif;
+            text-shadow: 1px 1px 2px rgba(255,255,255,0.6);
+        }
+
+        /* --- STYLE KARTU MINTA MAAF --- */
+        .apol-container {
+            text-align: center;
+            padding: 30px 20px;
+            animation: floatAnim 3s ease-in-out infinite;
+        }
+        .apol-icon {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        .apol-box {
+            background: rgba(255, 255, 255, 0.7);
+            padding: 15px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: inset 0 0 10px rgba(255, 182, 193, 0.2);
+        }
+        .apol-text {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #55443c;
+        }
+        .apol-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            position: relative;
+            height: 50px;
+            align-items: center;
+        }
+        .btn-apol {
+            padding: 10px 25px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .btn-yes {
+            background: #ff4d6d;
+            color: white;
+        }
+        .btn-yes:hover {
+            background: #ff758f;
+            transform: scale(1.1);
+        }
+        .btn-no {
+            background: #ced4da;
+            color: #495057;
+            position: absolute;
+        }
+
+        /* --- STYLE COUNTER (DAYS TOGETHER) --- */
+        .counter-container {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            margin-top: 10px;
+        }
+        .counter-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .counter-val {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #ff4d6d;
+        }
+        .counter-lbl {
+            font-size: 0.9rem;
+            color: #7d6b60;
+            font-weight: 600;
+        }
+
+        /* --- STYLE POLAROID GALLERY --- */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            padding: 10px 5px;
+        }
+        .polaroid {
+            background: #ffffff;
+            padding: 10px 10px 15px 10px;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+            border-radius: 4px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            cursor: pointer;
+        }
+        .polaroid img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border: 1px solid #f0f0f0;
+            border-radius: 2px;
+            display: block;
+        }
+        .polaroid-caption {
+            text-align: center;
+            font-size: 0.9rem;
+            font-weight: bold;
+            color: #55443c;
+            margin-top: 10px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .polaroid:hover {
+            transform: scale(1.08) rotate(0deg) !important;
+            box-shadow: 0 12px 24px rgba(255, 77, 109, 0.25);
+            z-index: 10;
+        }
+
+        /* Animasi Efek Mengambang */
+        @keyframes floatAnim {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        /* Responsif HP Kecil */
+        @media (max-width: 400px) {
+            .gallery-grid { grid-template-columns: 1fr; gap: 25px; }
+            .polaroid img { height: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- 1. KARTU MINTA MAAF INTERAKTIF (LUCU & GEMESIN) -->
+        <div class="glass-card apol-container" style="border: 2px dashed #ff85a2;">
+            <div class="apol-icon">🥺👉👈</div>
+            <h2 class="apol-title">Yayank... Maafin Aku Ya?</h2>
+            
+            <div class="apol-box">
+                <p class="apol-text">
+                    Aku tau aku tadi bikin kamu kesel dan ngambek... Maaf ya sayang, aku ga ada maksud begitu sama sekali. Aku sayang banget sama kamu dan ga suka kalau kita marahan kayak gini 😭❤️.
+                </p>
+                <p class="apol-text" style="font-weight: bold; margin-top: 10px; color: #ff4d6d;">
+                    Senyum dong cantik, masa cemberut terus? Nanti imutnya ilang loh! ✨
+                </p>
+            </div>
+
+            <!-- Tombol Interaktif Jahil -->
+            <div class="apol-buttons">
+                <button class="btn-apol btn-yes" onclick="maafinPacar()">Iya, Dimaafin ❤️</button>
+                <button class="btn-apol btn-no" id="btn-no" onmouseover="kaburAja()" onclick="kaburAja()">Enggak! 😜</button>
+            </div>
+        </div>
+
+
+        <!-- 2. KARTU DAYS TOGETHER (SUDAH DIUBAH KE 2 BULAN 20 HARI) -->
+        <div class="glass-card">
+            <h2 class="section-title" style="font-size: 2.2rem; margin-bottom: 5px;">Days Together</h2>
+            <p style="text-align: center; font-size: 0.85rem; font-weight: 600; color: #7d6b60; margin-bottom: 15px;">Sejak kita resmi jadian:</p>
+            <div class="counter-container">
+                <div class="counter-item">
+                    <span class="counter-val" id="years-val">0</span>
+                    <span class="counter-lbl">Tahun</span>
+                </div>
+                <div class="counter-item">
+                    <span class="counter-val" id="months-val">2</span>
+                    <span class="counter-lbl">Bulan</span>
+                </div>
+                <div class="counter-item">
+                    <span class="counter-val" id="days-val">20</span>
+                    <span class="counter-lbl">Hari</span>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- 3. POLAROID PHOTO GALLERY (DENGAN REFRESH PATH FOLDER IMAGES) -->
+        <div class="glass-card">
+            <h2 class="section-title">Memories Together</h2>
+            <p style="text-align: center; font-size: 0.85rem; font-weight: 600; margin-bottom: 15px; color:#7d6b60;">Klik foto untuk melihat keimutannya ✨</p>
+            
+            <div class="gallery-grid">
+                <!-- Polaroid 1 -->
+                <div class="polaroid" style="transform: rotate(-4deg);">
+                    <img src="images/image_2e7c00.jpg" alt="Cantik">
+                    <div class="polaroid-caption">Cantik Banget ❤️</div>
+                </div>
+                <!-- Polaroid 2 -->
+                <div class="polaroid" style="transform: rotate(3deg);">
+                    <img src="images/image_2e7be6.jpg" alt="Foto Box 1">
+                    <div class="polaroid-caption">Unyu Berdua 👩‍❤️‍👨</div>
+                </div>
+                <!-- Polaroid 3 -->
+                <div class="polaroid" style="transform: rotate(-2deg);">
+                    <img src="images/image_2e7be3.jpg" alt="Cubit Pipi">
+                    <div class="polaroid-caption">Pipi Gemoy 🥰</div>
+                </div>
+                <!-- Polaroid 4 -->
+                <div class="polaroid" style="transform: rotate(5deg);">
+                    <img src="images/image_2e7be1.jpg" alt="Jas Hujan">
+                    <div class="polaroid-caption">Nangor Rain 🌧️</div>
+                </div>
+                <!-- Polaroid 5 -->
+                <div class="polaroid" style="transform: rotate(-5deg);">
+                    <img src="images/image_2e7bc5.jpg" alt="Senyum">
+                    <div class="polaroid-caption">My Fav Smile 😁</div>
+                </div>
+                <!-- Polaroid 6 -->
+                <div class="polaroid" style="transform: rotate(2deg);">
+                    <img src="images/image_2e7bc2.jpg" alt="Mata Bulat">
+                    <div class="polaroid-caption">Matanya Indah ✨</div>
+                </div>
+                <!-- Polaroid 7 -->
+                <div class="polaroid" style="transform: rotate(-3deg);">
+                    <img src="images/image_2e7bab.jpg" alt="Di Mobil">
+                    <div class="polaroid-caption">Shining Bright ☀️</div>
+                </div>
+                <!-- Polaroid 8 -->
+                <div class="polaroid" style="transform: rotate(4deg);">
+                    <img src="images/image_2e7ba2.jpg" alt="Pegang Kepala">
+                    <div class="polaroid-caption">Pasrah Ya 😭❤️</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SCRIPT INTERAKTIF JAHIL UNTUK TOMBOL MINTA MAAF -->
+    <script>
+        // Fungsi membuat tombol "Enggak!" lari pas didekati kursor / disentuh di HP
+        function kaburAja() {
+            const btnNo = document.getElementById('btn-no');
+            const x = Math.random() * (window.innerWidth - btnNo.clientWidth - 40);
+            const y = (Math.random() * 150) - 75; 
+            
+            btnNo.style.position = 'fixed';
+            btnNo.style.left = Math.max(10, x) + 'px';
+            btnNo.style.top = Math.max(40, (window.innerHeight / 2) + y) + 'px';
+        }
+
+        // Fungsi saat tombol "Iya, Dimaafin" ditekan
+        function maafinPacar() {
+            alert("Yayyy! Makasih banyak sayanggg 🥰❤️ Janji ga bikin kamu kesal lagi deh. I love youuuuu!");
+            document.getElementById('btn-no').style.display = 'none'; // Sembunyikan tombol enggak
+        }
+    </script>
+</body>
+</html>
